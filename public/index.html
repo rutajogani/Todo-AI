@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMate AI - Task Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>TaskMate <span>AI</span></h2>
+            </div>
+            <div class="user-profile">
+                <div class="user-avatar">U</div>
+                <div>
+                    <h3>My Workspace</h3>
+                    <p>Personal Account</p>
+                </div>
+            </div>
+            <nav class="navigation">
+                <h4>MENU</h4>
+                <a href="#" class="nav-link active">
+                    📋 All Tasks
+                </a>
+                <a href="#" class="nav-link">
+                    📅 Today
+                </a>
+                <a href="#" class="nav-link">
+                    ⭐ Important
+                </a>
+                <a href="#" class="nav-link">
+                    ⏰ Upcoming
+                </a>
+                <h4 class="category-title">CATEGORIES</h4>
+                <a href="#" class="nav-link">💻 Work</a>
+                <a href="#" class="nav-link">📚 Study</a>
+                <a href="#" class="nav-link">🏠 Personal</a
+            </nav>
+            <div class="sidebar-footer">
+                <p>Powered by TaskMate AI</p>
+            </div>
+        </aside>
+        <main class="main-content">
+            <header class="top-header">
+                <div>
+                    <h1>My Tasks</h1>
+                    <p>Manage your daily activities</p>
+                </div>
+                <button class="profile-button">U</button>
+            </header>
+            <section class="stats-container">
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2>12</h2>
+                </div>
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2>5</h2>
+                </div>
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2>7</h2>
+                </div>
+            </section>
+            <section class="add-task-section">
+                <h2>Add New Task</h2>
+                <div class="task-input-group">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What do you need to do?"
+                    >
+                    <button id="addTaskBtn">
+                        + Add Task
+                    </button>
+                </div>
+            </section>
+            <section class="task-section">
+                <div class="section-header">
+                    <h2>Today's Tasks</h2>
+                    <span>View all</span>
+                </div>
+                <div class="task-list" id="taskList">
+                    <div class="task-item">
+                        <input type="checkbox">
+                        <div class="task-details">
+                            <h3>Complete Python assignment</h3>
+                            <p>Today · 10:00 AM</p>
+                        </div>
+                        <span class="priority high">High</span>
+                    </div>
+                    <div class="task-item">
+                        <input type="checkbox">
+                        <div class="task-details">
+                            <h3>Study JavaScript</h3>
+                            <p>Today · 2:00 PM</p>
+                        </div>
+                        <span class="priority medium">Medium</span>
+                    </div>
+                    <div class="task-item">
+                        <input type="checkbox">
+                        <div class="task-details">
+                            <h3>Read database notes</h3>
+                            <p>Today · 5:00 PM</p>
+                        </div>
+                        <span class="priority low">Low</span>
+                    </div>
+                </div>
+            </section>
+            <section class="planning-section">
+                <div>
+                    <h2>🤖 AI Daily Planning</h2>
+                    <p>
+                        Let your AI assistant organize your
+                        daily tasks and priorities.
+                    </p>
+                </div>
+                <button id="planningBtn">
+                    Plan My Day
+                </button>
+            </section>
+        </main>
+        <aside class="chat-panel">
+            <div class="chat-header">
+                <div class="ai-avatar">🤖</div>
+                <div>
+                    <h2>TaskMate AI</h2>
+                    <p>● AI Assistant Online</p>
+                </div>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="ai-message">
+                    Hello! 👋
+                    <br><br>
+                    I'm your TaskMate AI assistant.
+                    <br><br>
+                    How can I help you manage your tasks today?
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input
+                    type="text"
+                    id="chatInput"
+                    placeholder="Ask me anything..."
+                >
+                <button id="sendMessageBtn">➤</button>
+            </div>
+            <p class="chat-footer">
+                Powered by Groq AI
+            </p>
+        </aside>
+    </div>
+</body>
+</html>
